@@ -10,15 +10,15 @@ game drop the press every time, which is what an online lag spike does.
 
 **A Jump tap:** without the plugin (left half) the dropped tap never jumps; with it (right half) Sephiroth jumps.
 
-![A one-frame Jump tap: lost without the plugin, a jump with it](docs/media/jump.gif)
+<video src="https://git.syntaxbyexample.com/intpa/ssbu-stall-press-carry/media/blob/8f59bf26fe20c1530f561f220a3af366443ad30e" aria-label="A one-frame Jump tap: lost without the plugin, a jump with it" autoplay muted loop playsinline controls></video> [Open the clip](docs/media/jump.mp4)
 
 **Left stick + A toward the opponent:** without the plugin the dropped smash never comes out; with it, it does.
 
-![A one-frame left stick + A: lost without the plugin, a smash with it](docs/media/left-stick.gif)
+<video src="https://git.syntaxbyexample.com/intpa/ssbu-stall-press-carry/media/blob/11eda168b01f85396f5296960297ae72d0a12c09" aria-label="A one-frame left stick + A: lost without the plugin, a smash with it" autoplay muted loop playsinline controls></video> [Open the clip](docs/media/left-stick.mp4)
 
 **A C-stick smash toward the opponent:** without the plugin nothing happens; with it, the smash comes out.
 
-![A one-frame C-stick flick: lost without the plugin, a smash with it](docs/media/c-stick.gif)
+<video src="https://git.syntaxbyexample.com/intpa/ssbu-stall-press-carry/media/blob/66a1b60b01214f731094610d49f0d48b646af11f" aria-label="A one-frame C-stick flick: lost without the plugin, a smash with it" autoplay muted loop playsinline controls></video> [Open the clip](docs/media/c-stick.mp4)
 
 *Eden, 2026-11-13. Each pair is two matches set up the same way: 0.6 s after GO, with both fighters on their spawn
 points at 0%, one one-frame press toward the opponent. The press is Sephiroth's (right); K. Rool (left) is the other
