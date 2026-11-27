@@ -87,7 +87,7 @@
   - Made with `tools/flick_clip.py`. Pushed as `2849027`, no tag.
 - **The README redo** (the operator's review via the primary 01:55Z: the GIFs looked off, and the README was too long
   a wall of text):
-  - **Three pairs:** `docs/media/jump.gif`, `left-stick.gif`, `c-stick.gif`, with an input display drawn from the
+  - **Three pairs:** `docs/media/jump.mp4`, `left-stick.mp4`, `c-stick.mp4`, with an input display drawn from the
     harness log and the probe (`tools/input_clip.py`).
   - **The README is GIF-led;** everything technical moved to `docs/TECHNICAL.md`. The old README GIFs
     `before-after.gif` and `cstick-before-after.gif` and the C-stick clips are removed (in git history at `2849027`).

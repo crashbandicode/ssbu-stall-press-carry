@@ -107,11 +107,11 @@ to the probe's record of the same pass by the console's system tick
 **An earlier boot, `dbl-gb-02420ee`** (a at 85%, 30 taps, 1280 px), lost none: 29 taps reached the mapping and 29
 jumped. At 14% stalls no tap fell entirely on dropped passes, so the GIF boots used 70%.
 
-**`docs/evidence/before.gif`** (tap 9 of `dbl-gb2-02420ee`):
+**`docs/evidence/before.mp4`** (tap 9 of `dbl-gb2-02420ee`):
 - Tap 8 jumps and b lands.
 - Tap 9's only sample is on a dropped pass, and b stays on the ground until tap 10.
 
-**`docs/evidence/after.gif`** (tap 13 of `dbl-ga-02420ee`):
+**`docs/evidence/after.mp4`** (tap 13 of `dbl-ga-02420ee`):
 - Tap 13's sample is dropped as well.
 - This plugin's carry line names it, the next frame receives it, and b jumps.
 
@@ -289,7 +289,7 @@ nothing showed what was pressed. So the README GIFs were made again (below).
 The primary's order of 01:55Z, after the operator's review: three pairs (a Jump tap, a left-stick input, a C-stick
 smash toward the opponent), each with the same situation on both sides, and an input display. These boots looked for
 inputs the game dropped on its own, mid-match. Their counts stand; their pairs were not used, because the two sides of
-each pair weren't set up the same way (the primary's review). The README GIFs come from the next section.
+each pair weren't set up the same way (the primary's review). The README clips come from the next section.
 
 **Setup, every boot:** as above (the stage `~/eden-runs/inputs-gif020/`), with:
 - **Eden:** the GDB-stub fix `2f315fc4` (`20261113-973abf9c2e3f-…`).
@@ -341,7 +341,7 @@ each pair weren't set up the same way (the primary's review). The README GIFs co
   presses. 3 came before the game took input (GO was first read from the name tags, which show before it), and the
   game got the other 6. Hence the set-up stall below.
 
-## The README GIFs: `gif020-stall-before-1` and `gif020-stall-after-1` (2026-11-13 05:13–06:18Z)
+## The README clips: `gif020-stall-before-1` and `gif020-stall-after-1` (2026-11-13 05:13–06:18Z)
 
 The primary's order of 05:13Z: pause console a for 0.7 s around b's one press at GO, the same on both sides, so only
 this plugin differs. The stall is set up so that the game drops the press every time; the README and the GIF captions
@@ -376,8 +376,8 @@ the tile cursor on both consoles), the fixed Eden `2f315fc4`, the GDB stub on be
 - **Every match** ended with `sync_end … desync_seen=0` on both consoles, with no notice, and every row passed.
 
 **The pairs** (left: without this plugin; right: with it; the same layout on both sides: K. Rool left, Sephiroth
-right, 0%). The README GIFs are `docs/media/<pair>.gif`; the clips are `docs/evidence/<pair>-before.gif` and
-`-after.gif`.
+right, 0%). The README clips are `docs/media/<pair>.mp4`; the clips are `docs/evidence/<pair>-before.mp4` and
+`-after.mp4`.
 
 | pair | without: match, dropped samples, what the game got | with: match, dropped samples, carry line, what the game got |
 |---|---|---|
@@ -394,7 +394,7 @@ right, 0%). The README GIFs are `docs/media/<pair>.gif`; the clips are `docs/evi
     press to 0.35 s after it).
   - The input display is titled "Sephiroth's input (harness)" (`--who Sephiroth`), since K. Rool, a's CPU, moves on
     its own and could be taken for the one pressing.
-  - The README GIFs are 1280×540, 5.5–5.6 s, 3.2–6.6 MB. The clips are 640×540, 1.1–3.3 MB, at most 14.3 frames a
+  - The README clips are 1280×540, 5.5–5.6 s, 3.2–6.6 MB. The clips are 640×540, 1.1–3.3 MB, at most 14.3 frames a
     second, with no frame shorter than 70 ms.
   - `docs/evidence/<pair>-{before,after}-clip.json`: the attempt each clip shows (its passes, frame, consumed input
     and carry line), the stall window and every output frame's start time.
@@ -427,3 +427,12 @@ lockstep never ran) and 0 carry lines. Offline play doesn't go through the locks
 - a replay A/B;
 - a measured match on a Switch. The release `749ed165` is on the card (the primary's install), but no Switch match
   has been measured.
+
+## Individual evidence clips
+
+| Take | Before | After |
+| --- | --- | --- |
+| Original jump tap | <video src="https://git.syntaxbyexample.com/intpa/ssbu-stall-press-carry/media/blob/848eff122004cc26f842138ae633cd1693371deb" aria-label="Original jump tap before" autoplay muted loop playsinline controls></video> [Open the clip](evidence/before.mp4) | <video src="https://git.syntaxbyexample.com/intpa/ssbu-stall-press-carry/media/blob/8657cced4583cfa4b4c3a7b8279bc5d2f91f9790" aria-label="Original jump tap after" autoplay muted loop playsinline controls></video> [Open the clip](evidence/after.mp4) |
+| Jump | <video src="https://git.syntaxbyexample.com/intpa/ssbu-stall-press-carry/media/blob/cf1070bac34cdcb19fa38401c1eba0d35efcc4c7" aria-label="Jump before" autoplay muted loop playsinline controls></video> [Open the clip](evidence/jump-before.mp4) | <video src="https://git.syntaxbyexample.com/intpa/ssbu-stall-press-carry/media/blob/7781c63e023c31c06ad3f1b6ea5132376cd1c38b" aria-label="Jump after" autoplay muted loop playsinline controls></video> [Open the clip](evidence/jump-after.mp4) |
+| Left stick | <video src="https://git.syntaxbyexample.com/intpa/ssbu-stall-press-carry/media/blob/b4fb4aad915b69170fd64e6b16d7153de4c64acc" aria-label="Left stick before" autoplay muted loop playsinline controls></video> [Open the clip](evidence/left-stick-before.mp4) | <video src="https://git.syntaxbyexample.com/intpa/ssbu-stall-press-carry/media/blob/3dcd6abc2dd3b558a26c744f6adac1d91e57b6de" aria-label="Left stick after" autoplay muted loop playsinline controls></video> [Open the clip](evidence/left-stick-after.mp4) |
+| C-stick | <video src="https://git.syntaxbyexample.com/intpa/ssbu-stall-press-carry/media/blob/5d8db3f7bf6e56483fcd88e494d18d49eda7adb8" aria-label="C-stick before" autoplay muted loop playsinline controls></video> [Open the clip](evidence/c-stick-before.mp4) | <video src="https://git.syntaxbyexample.com/intpa/ssbu-stall-press-carry/media/blob/57524420a00e8c294b12389a1b4caa459166677f" aria-label="C-stick after" autoplay muted loop playsinline controls></video> [Open the clip](evidence/c-stick-after.mp4) |
