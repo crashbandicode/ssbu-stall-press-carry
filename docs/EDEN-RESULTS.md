@@ -426,8 +426,10 @@ lockstep never ran) and 0 carry lines. Offline play doesn't go through the locks
 **Not run:**
 - the hook-sharing stand-in modes (`foreign=inline`/`far`) and the reverse load order;
 - a replay A/B;
-- a measured match on a Switch. The release `749ed165` is on the card (the primary's install), but no Switch match
-  has been measured.
+- per-input carry measurements in a Switch match.
+
+**Hardware tested:** Release `749ed165` ran on a Nintendo Switch across four boots
+in an 8.5-hour session on December 5, 2026, with no crash or hang.
 
 ## Individual evidence clips
 

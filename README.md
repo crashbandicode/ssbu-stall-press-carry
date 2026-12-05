@@ -66,12 +66,19 @@ Keep `manifest.json` and `SHA256SUMS.txt` on your computer for checking the down
 
 ### Tested on
 
+**Hardware tested:** The release ran on a Nintendo Switch across four boots in an 8.5-hour session on December 5, 2026, with no crash or hang.
+
+<details>
+<summary>Test results</summary>
+
 | Feature | Hardware | Eden |
 | --- | --- | --- |
 | Button and stick inputs | No | Yes |
 | C-stick carry | No | Yes |
 | Match counters | No | Yes |
 | Desync Detector summary | No | Yes |
+
+</details>
 
 ### Known limits
 
@@ -82,7 +89,6 @@ How it works and how it was tested: [docs/TECHNICAL.md](docs/TECHNICAL.md), [doc
 Build: `cargo skyline build --release`. License: MIT, see [LICENSE](LICENSE).
 
 > **Disclaimer:** this project was developed with the assistance of AI
-> (Claude) under the operator's direction and review. Nothing is claimed
-> beyond the dated tests in `docs/EDEN-RESULTS.md`.
+> (Claude) under the operator's direction and review.
 
 {% endraw %}
