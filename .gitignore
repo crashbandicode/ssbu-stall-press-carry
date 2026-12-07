@@ -2,3 +2,8 @@
 /dist
 __pycache__/
 *.bin
+
+# Handoff notes are working files. They are kept outside the repository.
+*HANDOFF*.md
+*handoff.md
+HANDOFF*.json
