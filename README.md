@@ -29,6 +29,8 @@ speed after the press.*
 
 ## Install
 
+**v0.2.1** (2026-12-29) is the current release. Maintenance release: rebuilt with a repaired Switch toolchain. It fixes a memory error that could cause crashes; nothing else changed. It behaves as v0.2.0, described below. Tested in Eden, not yet on a Switch. [Download](https://git.syntaxbyexample.com/intpa/ssbu-stall-press-carry/releases/tag/v0.2.1)
+
 Stall Press Carry v0.2.0 (2026-11-14) recovers brief button presses and stick flicks during online and local wireless stalls.
 
 ### What you need
@@ -42,7 +44,7 @@ Stall Press Carry v0.2.0 (2026-11-14) recovers brief button presses and stick fl
 
 ### Install
 
-1. Fully close Smash. Download `libssbu_stall_press_carry.nro` from [release v0.2.0](https://git.syntaxbyexample.com/intpa/ssbu-stall-press-carry/releases/tag/v0.2.0).
+1. Fully close Smash. Download `libssbu_stall_press_carry.nro` from [release v0.2.1](https://git.syntaxbyexample.com/intpa/ssbu-stall-press-carry/releases/tag/v0.2.1).
 2. Copy it to `sd:/atmosphere/contents/01006A800016E000/romfs/skyline/plugins/libssbu_stall_press_carry.nro` on the SD card. Replace the existing file if prompted.
 3. Start Smash.
 
